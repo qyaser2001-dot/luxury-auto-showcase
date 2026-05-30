@@ -1,0 +1,227 @@
+---
+
+Use this prompt in your vibe coding software:
+
+Build a world-class, ultra-premium, bilingual (Arabic + English) luxury car rental website for a company called “Alfadah Rental Car” based in the UAE.
+
+This website must look like a high-end Dubai luxury mobility brand (not a normal rental site). It should feel expensive, cinematic, emotionally persuasive, and extremely optimized for conversions (calls + WhatsApp bookings).
+
+---
+
+BUSINESS DETAILS:
+
+* Company Name: Alfadah Rental Car
+* Industry: Luxury & Economy Car Rental
+* Location: Khor Fakkan cinema road - Al bardy - Fujairah, UAE
+* Open 24/7
+* Phone: 050 338 1233
+* Rating: 4.9 (59 Reviews)
+* Service Areas: Fujairah, Khor Fakkan, Sharjah, kalba
+
+---
+
+PRIMARY GOALS (CRITICAL):
+
+1. Maximize WhatsApp + Call conversions
+2. Create instant trust in 3 seconds
+3. Make the brand feel premium like a Dubai luxury fleet
+4. Mobile-first performance (90% traffic assumed mobile)
+5. Bilingual experience (Arabic RTL + English LTR)
+
+---
+
+DESIGN DIRECTION (VERY IMPORTANT):
+
+* Ultra luxury minimalist aesthetic
+* Inspired by: Tesla UI + Rolls Royce branding + Dubai supercar rental agencies
+* Dark + light luxury blend (white, black, deep blue, chrome silver, gold accents)
+* Cinematic car photography feel
+* Smooth glassmorphism + blur layers
+* Subtle animated gradients (no cheap flashy effects)
+* Micro-interactions everywhere
+* High-end typography (modern sans + Arabic premium font like “Cairo / Noto Kufi Arabic”)
+
+---
+
+LOGO + BRANDING SYSTEM:
+
+* Top-left logo placeholder (“Alfadah Rental Car”)
+* Animated logo entrance on load
+* Sticky transparent navbar
+* Language switcher (EN / AR)
+* Favicon support
+
+---
+
+BILINGUAL SYSTEM (VERY IMPORTANT):
+
+* Full website supports Arabic + English
+* Language toggle (EN / AR)
+* Arabic RTL support
+* All content duplicated (headings, buttons, forms, FAQs)
+* Default language: English
+
+---
+
+HOMEPAGE STRUCTURE:
+
+### 1. HERO SECTION
+
+* Full-screen cinematic car background
+* Headline: “Drive Luxury. Anytime.” / “قد الفخامة في أي وقت”
+* CTA buttons:
+
+  * Book Instantly / احجز الآن
+  * WhatsApp Now
+  * Call Direct
+* Trust badges:
+
+  * 24/7 Available
+  * 4.9★ Rated
+  * Instant Booking
+  * Premium Fleet
+
+---
+
+### 2. LIVE TRUST BAR
+
+Sticky mobile bar:
+
+* Call button
+* WhatsApp button
+* Open 24/7
+* Rating badge
+
+---
+
+### 3. FLEET SHOWCASE (ONLY THESE CARS)
+
+Create premium car cards using ONLY these models with real high-quality images:
+
+* Nissan Sunny
+* Nissan Altima
+* Lexus IS
+* Chevrolet Malibu
+
+Each card includes:
+
+* Image of the car (high-end real photo)
+* Specs (Auto, AC, Seats)
+* Price placeholder
+* Rent Now / احجز الآن
+* WhatsApp Inquiry button
+
+Add filter tabs:
+Economy | Sedan | Luxury | All
+
+---
+
+### 4. WHY CHOOSE US
+
+* 24/7 Service
+* Fast Approval
+* Clean & Sanitized Cars
+* Doorstep Delivery
+* Best Price Guarantee
+* VIP Experience
+
+Animated counters:
+
+* Happy Clients
+* Cars Available
+* Bookings per Month
+
+---
+
+### 5. EXPERIENCE SECTION
+
+“Not just a rental. A driving experience.”
+
+Luxury lifestyle visuals + emotional copy.
+
+---
+
+### 6. REVIEWS
+
+Carousel testimonials with Arabic + English names.
+
+---
+
+### 7. BOOKING ENGINE
+
+Simple form:
+
+* Pickup Date
+* Return Date
+* Car Type
+* Name
+* Phone
+
+CTA:
+
+* Confirm Booking
+* WhatsApp Booking (primary)
+
+---
+
+### 8. SERVICE AREAS
+
+Fujairah | Khor Fakkan | Sharjah
+
+---
+
+### 9. FAQ
+
+Accordion layout (bilingual)
+
+---
+
+### 10. FOOTER
+
+Company info + contacts + WhatsApp + map placeholder
+
+---
+
+TECHNICAL REQUIREMENTS:
+
+* React + Tailwind CSS
+* Framer Motion animations
+* Mobile-first responsive design
+* Sticky CTA bar (Call + WhatsApp)
+* Floating WhatsApp button
+* SEO optimized (Arabic + English)
+* Local business schema
+* Fast loading performance
+
+---
+
+VISUAL REQUIREMENTS:
+
+* Premium cinematic UI
+* Glassmorphism cards
+* Smooth hover animations
+* Parallax hero
+* Soft shadows + glow accents
+* Luxury spacing system
+
+---
+
+IMAGES RULE (IMPORTANT):
+
+Use ONLY high-quality real car images for:
+
+* Nissan Sunny
+* Nissan Altima
+* Lexus IS
+* Chevrolet Malibu
+
+No other car brands should be included.
+
+---
+
+INSPIRED BY:
+
+* Tesla UI
+* Rolls Royce digital experience
+* Dubai luxury car rental websites
+* Apple product landing pages

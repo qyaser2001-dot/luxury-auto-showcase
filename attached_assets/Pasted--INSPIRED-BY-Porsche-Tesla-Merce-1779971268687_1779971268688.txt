@@ -1,0 +1,199 @@
+أكيد—هاي نفس البرومبت بعد ما عدلت قسم “INSPIRED BY” وحطيت أنواع السيارات بدل Porsche / Tesla / Mercedes:
+
+---
+
+Use this prompt in your vibe coding software:
+
+Build a premium, modern, visually stunning website for a luxury car rental company called “Alfadah Rental Car”.
+
+The website should feel sleek, expensive, cinematic, and ultra-modern — similar to luxury automotive brands and premium Dubai rental companies. The design must instantly communicate trust, speed, elegance, and high-end customer service.
+
+BUSINESS INFORMATION:
+
+* Company Name: Alfadah Rental Car
+* Industry: Car Rental Agency
+* Rating: 4.9 Stars (59 Reviews)
+* Location: Khor Fakkan cinema road - Al bardy - Fujairah, UAE
+* Open 24 Hours
+* Phone Number: 050 338 1233
+* Service Area: Fujairah, Khor Fakkan, Sharjah, UAE
+
+WEBSITE GOALS:
+
+* Generate bookings and WhatsApp inquiries
+* Look premium and luxurious
+* Showcase rental vehicles beautifully
+* Build trust instantly
+* Convert mobile visitors into customers fast
+* Feel like a high-end Dubai-style rental brand
+
+DESIGN STYLE:
+
+* Dark luxury aesthetic
+* Black, charcoal, silver, and gold accents
+* Cinematic car visuals
+* Smooth scrolling animations
+* Glassmorphism UI elements
+* Modern typography
+* High-end landing page style
+* Minimal but powerful design
+* Premium spacing like Apple/Tesla websites
+* Mobile-first responsive design
+
+HOMEPAGE STRUCTURE:
+
+1. HERO SECTION
+   Create a stunning full-screen hero section with:
+
+* Luxury car background video or cinematic image
+* Bold headline:
+  “Drive Luxury. Anytime.”
+* Subheadline:
+  “24/7 Premium Car Rental Services in Fujairah & Khor Fakkan”
+* CTA buttons:
+
+  * “Book Now”
+  * “Call Us”
+  * “WhatsApp”
+* Add floating trust badges:
+
+  * Open 24/7
+  * 4.9 Star Rated
+  * Fast Booking
+  * Premium Cars
+
+2. FEATURED CARS SECTION
+   Create beautiful luxury vehicle cards with:
+
+* Large car images
+* Daily pricing placeholders
+* Vehicle specs
+* Hover animations
+* “Rent Now” buttons
+
+Include categories:
+
+* Economy Cars
+* Mid-size Sedans
+* Luxury Sedans
+* SUVs
+* Family Cars
+
+Use these exact car models:
+
+* Nissan Sunny
+* Nissan Altima
+* Lexus IS
+* Chevrolet Malibu
+
+3. WHY CHOOSE US
+   Add animated premium feature cards:
+
+* 24/7 Service
+* Fast Approval
+* Affordable Prices
+* Clean & Sanitized Cars
+* Luxury Experience
+* Pickup & Delivery Available
+
+4. ABOUT SECTION
+   Write premium persuasive copy about the company being reliable, professional, and customer-focused.
+
+5. CUSTOMER REVIEWS
+   Create elegant testimonial cards with:
+
+* Star ratings
+* Customer names
+* Smooth slider animations
+* Luxury styling
+
+6. SERVICE AREAS
+   Highlight:
+
+* Fujairah
+* Khor Fakkan
+* Sharjah
+* Nearby UAE areas
+
+7. BOOKING SECTION
+   Include:
+
+* Simple booking form
+* Pickup date
+* Return date
+* Vehicle type selector
+* WhatsApp booking CTA
+* Click-to-call button
+
+8. GALLERY SECTION
+   Create a stylish car showcase gallery with:
+
+* Luxury photography placeholders
+* Hover zoom effects
+* Cinematic layout
+
+9. FAQ SECTION
+   Accordion style FAQs:
+
+* Requirements to rent
+* Payment methods
+* Deposit info
+* Insurance
+* Delivery service
+
+10. FOOTER
+    Include:
+
+* Company details
+* Contact information
+* Social media icons
+* Quick links
+* WhatsApp CTA
+* Google Maps placeholder
+
+TECHNICAL REQUIREMENTS:
+
+* Use React + Tailwind CSS
+* Use Framer Motion animations
+* Add smooth page transitions
+* Add loading animations
+* Sticky mobile booking button
+* Floating WhatsApp button
+* SEO optimized
+* Extremely fast performance
+* Modern responsive layout
+* Schema markup for local business
+* Dark mode luxury UI
+
+VISUAL EFFECTS:
+
+* Parallax scrolling
+* Cinematic gradients
+* Subtle glowing accents
+* Animated counters
+* Scroll-triggered reveals
+* Premium hover interactions
+* Glassmorphism cards
+* Soft shadows and reflections
+
+COPY STYLE:
+
+* Premium
+* Confident
+* Luxurious
+* Minimal
+* Professional
+* High-converting
+
+INSPIRED BY:
+
+* Nissan Sunny
+* Nissan Altima
+* Lexus IS
+* Chevrolet Malibu
+* Luxury Dubai rental websites
+* Apple product landing pages
+
+The final result should feel like a world-class luxury rental brand website with exceptional UI/UX, cinematic visuals, premium animations, and high conversion focus.
+
+---

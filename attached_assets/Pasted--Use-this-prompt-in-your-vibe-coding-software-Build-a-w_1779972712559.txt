@@ -1,0 +1,253 @@
+
+
+---
+
+Use this prompt in your vibe coding software:
+
+Build a world-class, ultra-premium, bilingual (Arabic + English) luxury car rental website for a company called “Alfadah Rental Car” based in the UAE.
+
+This website must look like a high-end Dubai luxury mobility brand (not a normal rental site). It should feel expensive, cinematic, emotionally persuasive, and extremely optimized for conversions (calls + WhatsApp bookings).
+
+---
+
+BUSINESS DETAILS:
+
+* Company Name: Alfadah Rental Car
+* Industry: Luxury & Economy Car Rental
+* Location: Khor Fakkan cinema road - Al bardy - Fujairah, UAE
+* Open 24/7
+* Phone: 050 338 1233
+* Rating: 4.9 (59 Reviews)
+* Service Areas: Fujairah, Khor Fakkan, Sharjah
+
+---
+
+PRIMARY GOALS (CRITICAL):
+
+1. Maximize WhatsApp + Call conversions
+2. Create instant trust in 3 seconds
+3. Make the brand feel premium like a Dubai luxury fleet
+4. Mobile-first performance (90% traffic assumed mobile)
+5. Bilingual experience (Arabic RTL + English LTR)
+
+---
+
+DESIGN DIRECTION (VERY IMPORTANT):
+
+* Ultra luxury minimalist aesthetic
+* Inspired by: Tesla UI + Rolls Royce branding + Dubai supercar rental agencies
+* Dark + light luxury blend (white, black, deep blue, chrome silver, gold accents)
+* Cinematic car photography feel
+* Smooth glassmorphism + blur layers
+* Subtle animated gradients (no cheap flashy effects)
+* Micro-interactions everywhere
+* High-end typography (modern sans + Arabic premium font like “Cairo / Noto Kufi Arabic”)
+
+---
+
+LOGO + BRANDING SYSTEM:
+
+* Create a top-left logo placeholder (icon + “Alfadah Rental Car”)
+* Add animated logo entrance on load
+* Sticky transparent navbar that turns solid on scroll
+* Language switcher (EN / AR) in top right
+* Favicon support
+* Brand consistency system (colors + spacing + buttons reusable components)
+
+---
+
+BILINGUAL SYSTEM (VERY IMPORTANT):
+
+* Full website must support Arabic + English
+* Language toggle button (EN / AR)
+* Arabic must be RTL properly structured
+* All content duplicated properly:
+
+  * Headings
+  * Buttons
+  * Forms
+  * FAQs
+  * Navigation
+* Default language: English
+* Auto-adjust layout direction based on language
+
+---
+
+HOMEPAGE STRUCTURE:
+
+### 1. HERO SECTION (HIGH IMPACT)
+
+* Full screen cinematic background (luxury car video/image)
+* Dark overlay with gradient glow
+
+Main headline:
+“Drive Luxury. Anytime.”
+Arabic: “قد الفخامة في أي وقت”
+
+Subheadline:
+“Premium 24/7 Car Rental in Fujairah & UAE”
+Arabic included
+
+CTAs (must be highly visible):
+
+* Book Instantly / احجز الآن
+* WhatsApp Now
+* Call Direct
+
+Trust indicators (animated):
+
+* 24/7 Available
+* 4.9★ Rated Customers
+* Instant Booking
+* Premium Fleet
+
+Add subtle animated motion (floating light, parallax depth)
+
+---
+
+### 2. LIVE TRUST BAR (NEW HIGH-CONVERSION FEATURE)
+
+Sticky animated bar showing:
+
+* Phone number
+* WhatsApp button
+* “Open Now 24/7”
+* Rating badge
+
+Always visible on mobile
+
+---
+
+### 3. FLEET SHOWCASE (CORE SECTION)
+
+Create luxury car cards with cinematic presentation:
+
+Vehicles:
+
+* Nissan Sunny (Economy)
+* Nissan Altima (Mid-Size)
+* Lexus IS (Luxury)
+* Chevrolet Malibu (Comfort)
+
+Each card includes:
+
+* Hover 3D tilt effect
+* Realistic lighting shadow
+* Specs (Auto, AC, 4-5 seats)
+* Daily price placeholder
+* Buttons:
+
+  * Rent Now / احجز
+  * WhatsApp Inquiry
+
+Add filter tabs:
+Economy | Sedan | Luxury | All
+
+---
+
+### 4. WHY CHOOSE US (HIGH-END STORYTELLING)
+
+Instead of basic cards, make it premium storytelling blocks:
+
+* 24/7 Elite Support
+* Instant Confirmation Booking
+* Clean & Sanitized Fleet
+* Doorstep Delivery Available
+* Best Price Guarantee
+* VIP Customer Experience
+
+Add animated counters:
+
+* Happy Clients
+* Cars Available
+* Daily Rentals
+
+---
+
+### 5. EXPERIENCE SECTION (NEW PREMIUM SECTION)
+
+Create cinematic section:
+
+“Not just a rental. A driving experience.”
+
+Include luxury lifestyle imagery and emotional copy:
+
+* Travel freedom
+* Business trips
+* Luxury comfort
+
+---
+
+### 6. REVIEWS SECTION (TRUST ENGINE)
+
+* Realistic review cards
+* Star animations
+* Sliding carousel
+* Names localized (Arabic + English)
+
+---
+
+### 7. BOOKING ENGINE (CONVERSION CORE)
+
+Ultra simple booking UI:
+
+Fields:
+
+* Pickup Date
+* Return Date
+* Car Type
+* Name
+* Phone
+
+Buttons:
+
+* Confirm Booking
+* WhatsApp Booking (primary CTA)
+
+Auto message template to WhatsApp:
+“Hi, I want to book a car from Alfadah Rental Car”
+
+---
+
+### 8. SERVICE AREAS
+
+Map-style UI:
+
+* Fujairah
+* Khor Fakkan
+* Sharjah
+* Nearby UAE regions
+
+---
+
+### 9. FAQ (OBJECTION HANDLING)
+
+Answer:
+
+* Requirements to rent
+* Deposit policy
+* Insurance
+* Delivery
+* Payment methods
+
+Accordion animated style
+
+---
+
+### 10. FOOTER (PREMIUM FINISH)
+
+* Company info
+* Phone + WhatsApp
+* Location
+* Social icons
+* Quick links
+* Mini booking CTA
+
+---
+
+TECHNICAL REQUIREMENTS (IMPORTANT):
+
+* React + Tailwind CSS
+* Framer Motion animations (premium only, not excessive)
+* Fully responsive mobile-first design
+* Sticky CTA mobile bar (Call + 
